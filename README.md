@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value. **Wed 11 Nov 2026, 12:00 UTC (13:00 CET).** Mainnet: **not tested (label B)**.
 >
 > **Not armed.** [prompts/REVIEW.md](prompts/REVIEW.md) does not yet contain `REVIEW_CLOSED`. A read does not start a runner. This clock is try 1. The reasoning is [plan/TRIES.md](plan/TRIES.md). The operator writes the closed line. Then, on Wednesday, the operator sends the desk paste and the Mini paste.
@@ -78,3 +82,12 @@ The review paste does not send. [prompts/REVIEW.md](prompts/REVIEW.md) is that p
 | [logs/README.md](logs/README.md) | The armed line, the fix log, the halt line, and the method file |
 
 Counts only. No key, seed, txid, covenant id, address, host or port in this repo.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
